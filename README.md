@@ -89,16 +89,4 @@ This is a full-stack book store application built with Go for the backend and Ne
 
 4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Learn More
 
-To learn more about the technologies used in this project, take a look at the following resources:
-
-- [Go Documentation](https://golang.org/doc/)
-- [Gin Documentation](https://gin-gonic.com/docs/)
-- [Next.js Documentation](https://nextjs.org/docs)
-- [React Documentation](https://reactjs.org/docs/getting-started.html)
-- [Redux Toolkit Documentation](https://redux-toolkit.js.org/introduction/getting-started)
-
-## License
-
-This project is licensed under the MIT License.
